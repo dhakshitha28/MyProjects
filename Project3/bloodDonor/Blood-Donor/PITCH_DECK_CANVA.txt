@@ -1,0 +1,208 @@
+═══════════════════════════════════════════════════════════════
+  BLOOD DONOR — CANVA PITCH DECK (5 SLIDES)
+  Copy each slide block into Canva. Font suggestion: Poppins / Montserrat
+  Colors: Red (#DC2626) · White · Dark gray (#1F2937)
+═══════════════════════════════════════════════════════════════
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SLIDE 1 — COVER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[LARGE TITLE]
+Blood Donor
+
+[SUBTITLE]
+Smart Blood Request & Donation Platform
+
+[TAGLINE — smaller text]
+Right blood · Right donor · Right time
+
+[BOTTOM LINE — your details]
+Presented by: Dhakshitha S
+Institution: KPR College of Arts Science and Research
+Date: 2026
+
+[CANVA DESIGN TIP]
+→ Full-bleed red gradient background
+→ White blood-drop icon centre-top
+→ Minimal text, bold title
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SLIDE 2 — THE PROBLEM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[HEADING]
+The Problem
+
+[SUBHEADING]
+Why do we need this platform?
+
+[BULLET 1 — icon: ⏱]
+Emergency-la blood venumna donors find panna hours eduthukum
+
+[BULLET 2 — icon: 📞]
+Phone calls & WhatsApp groups — slow, unorganised, no tracking
+
+[BULLET 3 — icon: 📍]
+Location, blood group match, donor availability — all manual check
+
+[BULLET 4 — icon: 🏥]
+Hospitals & blood banks connect aaga separate systems use pannanum
+
+[CALLOUT BOX — bottom]
+Every 2 seconds, someone in the world needs blood.
+Delays can cost lives.
+
+[CANVA DESIGN TIP]
+→ Split layout: left = heading, right = 4 icon bullets
+→ Use light red/pink background for callout box
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SLIDE 3 — OUR SOLUTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[HEADING]
+Our Solution
+
+[SUBHEADING]
+One platform. Four roles. Zero confusion.
+
+[INTRO LINE]
+Blood Donor is a web-based system that connects Users, Donors,
+Hospitals, and Blood Banks in a single smart platform.
+
+[4 COLUMN CARDS]
+
+  👤 USER              🩸 DONOR
+  Request blood        Accept / reject
+  from donors or       incoming requests
+  blood banks          near their location
+
+  🏥 HOSPITAL          🏦 BLOOD BANK
+  Manage patients      Manage inventory
+  Send requests        Approve requests
+  to donors / banks    Issue blood units
+
+[BOTTOM LINE — bold]
+GPS location + blood group matching = faster, smarter connections
+
+[CANVA DESIGN TIP]
+→ 2×2 grid of rounded cards with icons
+→ Each card: icon + role name + 2 short lines
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SLIDE 4 — KEY FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[HEADING]
+Key Features
+
+[SUBHEADING]
+What makes Blood Donor different?
+
+[FEATURE GRID — 6 boxes, 2 rows × 3 columns]
+
+  📍 GPS Live Location
+  Capture real-time location before every request
+
+  🗺 Map-Based Search
+  Find nearby donors on OpenStreetMap (25 km radius)
+
+  🩸 Smart Matching
+  Blood group compatibility + 90-day cooldown check
+
+  📢 Flexible Requests
+  Send to selected donors OR broadcast to all nearby
+
+  🏦 Blood Bank Module
+  Inventory, approve/reject, issue history & alerts
+
+  📊 Live Dashboards
+  Track pending, accepted & rejected requests in real time
+
+[CANVA DESIGN TIP]
+→ Icon + title + one-line description per box
+→ Alternating red/white card backgrounds
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SLIDE 5 — TECH STACK & CLOSING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[HEADING]
+Built With Modern Technology
+
+[TECH ROW — logo-style text badges]
+  React  ·  Spring Boot  ·  MySQL  ·  Docker  ·  JWT  ·  Leaflet Maps
+
+[LEFT COLUMN — How it works]
+HOW IT WORKS
+  1. User / Hospital needs blood
+  2. GPS + blood group + pincode entered
+  3. System finds eligible nearby donors
+  4. Donor accepts → request tracked live
+
+[RIGHT COLUMN — Future scope]
+FUTURE SCOPE
+  • Mobile app (Android / iOS)
+  • SMS & WhatsApp alerts
+  • AI emergency priority routing
+  • State-wide blood bank network
+
+[CLOSING LINE — large, centred]
+Blood Donor saves lives by connecting
+the right people at the right time.
+
+[THANK YOU]
+Thank You 🩸
+Questions?
+
+[CANVA DESIGN TIP]
+→ Dark background, white text for closing
+→ Red accent on "Thank You" and blood drop emoji
+
+
+═══════════════════════════════════════════════════════════════
+  BONUS: SPEAKER NOTES (not on slide — for your reference)
+═══════════════════════════════════════════════════════════════
+
+Slide 1 (30 sec)
+  Introduce yourself and project name. One line: "We built a
+  platform that connects blood seekers with donors instantly."
+
+Slide 2 (45 sec)
+  Explain real-world pain. Example: "Hospital-la patient-ku O+
+  blood venum, but nearby donor enga irukanga-nu theriyadhu."
+
+Slide 3 (60 sec)
+  Walk through 4 roles. Emphasise: not just a donor app — full
+  ecosystem including hospitals and blood banks.
+
+Slide 4 (90 sec)
+  This is your main slide. If demo irundha, screenshot show pannunga:
+  map search, accept request, blood bank dashboard.
+
+Slide 5 (45 sec)
+  Tech stack quick mention. End with impact line. Invite questions.
+
+Total time: ~4–5 minutes
+
+═══════════════════════════════════════════════════════════════
+  CANVA QUICK SETUP
+═══════════════════════════════════════════════════════════════
+
+1. Canva → Create a design → Presentation (16:9)
+2. Search template: "Medical" or "Startup Pitch Deck"
+3. Pick red/white theme
+4. 5 slides — paste text from each block above
+5. Add screenshots from your app on Slide 3 & 4
+6. Export as PDF or present directly from Canva
+
+Suggested Canva template keywords:
+  "Healthcare pitch deck"
+  "Startup presentation red"
+  "Medical technology slides"
